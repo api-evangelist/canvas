@@ -5,6 +5,9 @@ artifacts:
   agentic-access/canvas-agentic-access.yml:
     method: generated
     evidence: declared in the artifact
+  ai-preferences/canvas-ai-preferences.yml:
+    method: harvested
+    evidence: declared in the artifact
   asyncapi/canvas-live-events-asyncapi.yml:
     method: unknown
     evidence: no authorship recorded
@@ -14,6 +17,12 @@ artifacts:
   authentication/canvas-authentication.yml:
     method: searched
     evidence: declared in the artifact
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
   changelog/canvas-changelog.yml:
     method: searched
     evidence: declared in the artifact
@@ -32,6 +41,9 @@ artifacts:
   collections/canvas.postman_collection.json:
     method: derived
     evidence: openapi/canvas
+  compliance/canvas-compliance.yml:
+    method: harvested
+    evidence: declared in the artifact
   components/canvas-components.yml:
     method: searched
     evidence: declared in the artifact
@@ -40,6 +52,9 @@ artifacts:
     evidence: declared in the artifact
   conventions/canvas-conventions.yml:
     method: searched
+    evidence: declared in the artifact
+  data-license/canvas-data-license.yml:
+    method: harvested
     evidence: declared in the artifact
   data-model/canvas-data-model.yml:
     method: derived
@@ -65,7 +80,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -132,6 +147,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-02T082323.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/canvas-lifecycle.yml:
@@ -1602,6 +1620,9 @@ artifacts:
   plans/canvas-plans-pricing.yml:
     method: searched
     evidence: declared in the artifact
+  privacy/canvas-privacy-policy.yml:
+    method: harvested
+    evidence: declared in the artifact
   rate-limits/canvas-rate-limits.yml:
     method: searched
     evidence: declared in the artifact
@@ -1643,6 +1664,9 @@ artifacts:
     evidence: declared in the artifact
   sla/canvas-sla.yml:
     method: generated
+    evidence: declared in the artifact
+  terms/canvas-terms-of-service.yml:
+    method: harvested
     evidence: declared in the artifact
   well-known/canvas-security.txt:
     method: unknown
